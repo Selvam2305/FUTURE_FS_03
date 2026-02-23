@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Indhu's Café | Coimbatore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Indhu's Café</h2>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Indhu's Café</h1>
+        <p>Great Coffee. Good Vibes. Better Prices.</p>
+
+        <div class="hero-buttons">
+            <a href="#menu" class="btn">View Menu</a>
+            <a href="#contact" class="btn secondary">Reserve Table</a>
+        </div>
+    </div>
+</section>
+
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Indhu’s Café was born from a simple dream — to create a cozy space in Coimbatore 
+        where everyone can enjoy high-quality coffee without spending too much. 
+        We believe great conversations and fresh coffee should be affordable for all.
+    </p>
+
+    <p>
+        Whether you're a student preparing for exams, a freelancer working on your next big idea, 
+        or friends catching up after a long day, our café is designed to feel like your second home. 
+        Warm lights, comfortable seating, soft music, and the aroma of freshly brewed coffee — 
+        that’s the Indhu’s Café experience.
+    </p>
+
+    <p>
+        We carefully select our ingredients, prepare every cup with love, and serve every guest 
+        with a smile. From classic espresso to delicious snacks and desserts, everything on our 
+        menu is made to satisfy both your taste and your budget.
+    </p>
+
+    <p>
+        At Indhu’s Café, it’s not just about coffee — it’s about creating memories, 
+        building friendships, and giving you a place where you always feel welcome.
+    </p>
+</section>
+
+
+<!-- ================= MENU ================= -->
+<section id="menu" class="menu">
+    <div class="container">
+        <h2>Our Menu</h2>
+
+<div class="menu-grid">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Coffee">
+        <h3>Coffee</h3>
+        <p>Espresso – ₹80</p>
+        <p>Cappuccino – ₹120</p>
+        <p>Latte – ₹130</p>
+        <p>Cold Coffee – ₹140</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Tea">
+        <h3>Tea</h3>
+        <p>Masala Tea – ₹40</p>
+        <p>Green Tea – ₹60</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Snacks">
+        <h3>Snacks</h3>
+        <p>Veg Sandwich – ₹90</p>
+        <p>Paneer Wrap – ₹120</p>
+        <p>French Fries – ₹80</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Desserts">
+        <h3>Desserts</h3>
+        <p>Chocolate Brownie – ₹100</p>
+        <p>Cheesecake – ₹150</p>
+    </div>
+</div>
+
+
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="gallery">
+    <div class="container">
+        <h2>Gallery</h2>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Coffee">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="Coffee Cups">
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814" alt="Cafe Interior">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb" alt="Cafe Sign">
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews" class="reviews">
+    <div class="container">
+        <h2>Customer Reviews</h2>
+
+        <div class="review-card">
+            ⭐⭐⭐⭐⭐ Best affordable café in Coimbatore! – Arjun
+        </div>
+
+        <div class="review-card">
+            ⭐⭐⭐⭐ Cozy place to work and chill – Priya
+        </div>
+
+        <div class="review-card">
+            ⭐⭐⭐⭐⭐ Loved the coffee and vibe! – Karthik
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Contact & Reservation</h2>
+
+    <form class="contact-form" id="reservationForm">
+
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="date" id="date" required>
+    <input type="time" id="time" required>
+    <input type="number" id="guests" placeholder="Number of People" required>
+
+    <button type="submit">Book Table</button>
+
+    <p id="bookingMessage"></p>
+
+</form>
+
+        <div class="contact-info">
+            <p>📍 Coimbatore, Tamil Nadu</p>
+            <p>🕒 Open Daily: 9 AM – 10 PM</p>
+        </div>
+
+        <a href="https://wa.me/919000000000" class="whatsapp">
+            Order on WhatsApp
+        </a>
+    </div>
+    <div class="contact-footer">
+© 2026 Indhu's Café | Designed by Selvam
+</div>
+</section>
+
+<script src="script.js"></script>
+<div class="lightbox" id="lightbox">
+    <img src="" alt="">
+</div>
+
+</body>
+</html>
